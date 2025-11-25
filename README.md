@@ -76,7 +76,7 @@ These include:
 
 ---
 
-## 🏋️ Training & Evaluation
+## Training & Evaluation
 
 ### **Baseline Performance**
 The initial 14-epoch baseline model showed:
